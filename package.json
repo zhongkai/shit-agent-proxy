@@ -1,0 +1,28 @@
+{
+  "name": "shit-agent-proxy",
+  "version": "1.0.0",
+  "description": "Transparent retry proxy for Claude Code API 429/5xx errors. Sleep & retry at proxy layer so Claude Code never sees the failure.",
+  "main": "lib/proxy.js",
+  "bin": {
+    "sap": "bin/sap.js",
+    "shit-agent-proxy": "bin/sap.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude-code",
+    "proxy",
+    "429",
+    "rate-limit",
+    "retry",
+    "exponential-backoff"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
